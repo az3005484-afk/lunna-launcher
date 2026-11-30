@@ -1,12 +1,12 @@
 {
-  "version": 14,
+  "version": 15,
   "package": "com.kranin",
   "client": {
-    "version_code": 1184,
-    "version_name": "16.23.0",
+    "version_code": 1597,
+    "version_name": "16.116.20532",
     "url": "https:\/\/github.com\/az3005484-afk\/lunna-launcher\/releases\/download\/client\/client.apk",
-    "sha256": "79aafc5920c99f9422e51a0021f7bf82b208877cd27ac8bb2c0601183b322f13",
-    "size": 124081107,
+    "sha256": "35c37570f4918589e8c07a3ba5a0c3022ddeb14eaba94f11ac0079738626f85d",
+    "size": 103260788,
     "activity": "com.blackhub.bronline.launcher.activities.MainActivity"
   },
   "cache": {
