@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "package": "com.kranin",
   "client": {
     "version_code": 1184,
@@ -22,7 +22,7 @@
     "forum_url": "https:\/\/wh36124.web1.maze-tech.ru\/index.php",
     "about_url": "https:\/\/t.me\/Lunna_Russia",
     "updates_title": "Обновление Игры!",
-    "updates_text": "Уважаемые игроки готовим для вас обновление игры"
+    "updates_text": "Зимнее обновление уже в игре! ❄"
   },
   "splash": {
     "url": "https:\/\/github.com\/az3005484-afk\/lunna-launcher\/releases\/download\/splash\/splash-10fce445.mp4",
