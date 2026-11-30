@@ -1,5 +1,5 @@
 {
-  "version": 12,
+  "version": 13,
   "package": "com.kranin",
   "client": {
     "version_code": 1184,
@@ -23,5 +23,10 @@
     "about_url": "https:\/\/t.me\/Lunna_Russia",
     "updates_title": "Обновление Игры!",
     "updates_text": "Уважаемые игроки готовим для вас обновление игры"
+  },
+  "splash": {
+    "url": "https:\/\/github.com\/az3005484-afk\/lunna-launcher\/releases\/download\/splash\/splash-10fce445.mp4",
+    "sha256": "10fce445a3186b977b63c4575a58352763976dd6bfe1bcdf90a80f65ef7509a0",
+    "size": 10388958
   }
 }
