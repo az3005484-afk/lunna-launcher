@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "package": "com.kranin",
   "client": {
     "version_code": 1184,
@@ -21,7 +21,7 @@
   "info": {
     "forum_url": "https:\/\/wh36124.web1.maze-tech.ru\/index.php",
     "about_url": "https:\/\/t.me\/Lunna_Russia",
-    "updates_title": "Поломка Игры!",
-    "updates_text": "У нас испорчен лаунчер будем делать новый и потом будете играть"
+    "updates_title": "Обновление Игры!",
+    "updates_text": "Уважаемые игроки готовим для вас обновление игры"
   }
 }
