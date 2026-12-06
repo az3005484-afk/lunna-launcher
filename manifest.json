@@ -1,12 +1,12 @@
 {
-  "version": 20,
+  "version": 21,
   "package": "com.ting.russia",
   "client": {
-    "version_code": 1622,
+    "version_code": 1623,
     "version_name": "16.21.0",
     "url": "https:\/\/github.com\/az3005484-afk\/lunna-launcher\/releases\/download\/client\/client.apk",
-    "sha256": "cb2195faca1360e7502e9a434462b705845d373e443ac42ea30174513a0d4b31",
-    "size": 131228608,
+    "sha256": "00d6856684f286b1766d05e9f385c2bf4653b30f61c0ace44df1689e7267b4be",
+    "size": 131232706,
     "activity": "com.blackhub.bronline.game.core.JNIActivity"
   },
   "cache": {
