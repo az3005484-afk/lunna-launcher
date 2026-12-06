@@ -1,5 +1,5 @@
 {
-  "version": 18,
+  "version": 19,
   "package": "com.kranin",
   "client": {
     "version_code": 1597,
@@ -28,5 +28,13 @@
     "url": "https:\/\/github.com\/az3005484-afk\/lunna-launcher\/releases\/download\/splash\/splash-c0475cc8.mp4",
     "sha256": "c0475cc8992910775c50036b72c8e591200ce1a87f7c2f68d66e243671ef97f2",
     "size": 8709193
+  },
+  "launcher": {
+    "version_code": 113,
+    "version_name": "1.2",
+    "url": "https:\/\/github.com\/az3005484-afk\/lunna-launcher\/releases\/download\/launcher\/launcher.apk",
+    "sha256": "8b0da09d962b58f30f70c26e02f48e8dd3d0fba050a45500b0cce39f524775df",
+    "size": 3835109,
+    "changelog": ""
   }
 }
